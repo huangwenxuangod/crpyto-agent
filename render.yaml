@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: crypto-perp-alpha-agent
+    runtime: python
+    plan: free
+    buildCommand: pip install -e ".[backtest,demo]"
+    startCommand: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT
+    healthCheckPath: /

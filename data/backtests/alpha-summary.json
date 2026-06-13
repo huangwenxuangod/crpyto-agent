@@ -1,0 +1,78 @@
+{
+  "engine": "NautilusTrader 1.228.0",
+  "symbol": "LABUSDT",
+  "hypothesis": {
+    "hypothesis_id": "basis_z_48h-return_reversal_48h",
+    "thesis": "range regime: combine basis_z_48h, return_reversal_48h for a short setup",
+    "regime": "range",
+    "factors": [
+      "basis_z_48h",
+      "return_reversal_48h"
+    ],
+    "weights": [
+      0.6000580046403713,
+      0.39994199535962877
+    ],
+    "direction": "short",
+    "entry_quantile": 0.9,
+    "holding_hours": 4,
+    "expected_edge_bps": 440.7414477342042,
+    "estimated_cost_bps": 14.0,
+    "accepted": true,
+    "rejection_reason": ""
+  },
+  "holdout_bars": 125,
+  "candidate_signals": 6,
+  "orders": 6,
+  "positions": 3,
+  "execution_pnl_usdt": "0.87314991",
+  "funding_pnl_usdt": "0.112700",
+  "net_pnl_usdt": "0.98584991",
+  "net_return_on_strategy_capital_pct": "0.9858499100",
+  "risk_gates": [
+    {
+      "gate": "market",
+      "passed": true,
+      "reason": "125 holdout bars available"
+    },
+    {
+      "gate": "alpha",
+      "passed": true,
+      "reason": "validation stability and 2x cost hurdle"
+    },
+    {
+      "gate": "execution",
+      "passed": true,
+      "reason": "net_pnl=0.98584991, profit_factor=1.70"
+    },
+    {
+      "gate": "portfolio",
+      "passed": true,
+      "reason": "100 USDT notional within 10,000 USDT paper account cap"
+    }
+  ],
+  "stats_pnls": {
+    "USDT": {
+      "PnL (total)": 0.87314991,
+      "PnL% (total)": 0.008731499099994836,
+      "Max Winner": 2.26684239,
+      "Avg Winner": 2.26684239,
+      "Min Winner": 2.26684239,
+      "Min Loser": -0.31910573,
+      "Avg Loser": -0.69684624,
+      "Max Loser": -1.07458675,
+      "Expectancy": 0.29104997,
+      "Win Rate": 0.3333333333333333
+    }
+  },
+  "stats_returns": {
+    "Returns Volatility (252 days)": 0.0028895727704073655,
+    "Average (Return)": 3.111570797342811e-05,
+    "Average Loss (Return)": -0.00013334675654752548,
+    "Average Win (Return)": 0.0002266938804678098,
+    "Sharpe Ratio (252 days)": 2.7136047548643165,
+    "Sortino Ratio (252 days)": 6.415908003261651,
+    "Profit Factor": 1.7000329542099881,
+    "Risk Return Ratio": 0.1709410318546041
+  }
+}

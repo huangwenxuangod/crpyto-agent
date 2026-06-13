@@ -1,0 +1,149 @@
+venue:
+  name: BINANCE
+  account_type: MARGIN
+  oms_type: NETTING
+  starting_balances:
+    - amount: 100000
+      currency: USDT
+execution:
+  start: "2026-05-11T00:00:00Z"
+  end: "2026-06-10T00:00:00Z"
+strategy:
+  module: strategy
+  class: CarryCompatibilityStrategy
+  config_class: CarryCompatibilityStrategyConfig
+  config:
+    trade_size: "1.0"
+    minimum_funding_rate: 0.0001
+    maximum_adverse_basis_rate: 0.003
+data_requirements:
+  required_bar_fields:
+    - spot_close
+    - funding_rate
+instruments:
+  - id: SKYAIUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: SKYAIUSDT
+    base_currency: SKYAI
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: SKYAIUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: TAGUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: TAGUSDT
+    base_currency: TAG
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: TAGUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: MAGMAUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: MAGMAUSDT
+    base_currency: MAGMA
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: MAGMAUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: CYSUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: CYSUSDT
+    base_currency: CYS
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: CYSUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: VELVETUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: VELVETUSDT
+    base_currency: VELVET
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: VELVETUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: USUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: USUSDT
+    base_currency: US
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: USUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: SOONUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: SOONUSDT
+    base_currency: SOON
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: SOONUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: BLESSUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: BLESSUSDT
+    base_currency: BLESS
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: BLESSUSDT.BINANCE-1-HOUR-LAST-EXTERNAL
+  - id: LABUSDT.BINANCE
+    kind: perpetual
+    raw_symbol: LABUSDT
+    base_currency: LAB
+    quote_currency: USDT
+    settlement_currency: USDT
+    price_precision: 6
+    size_precision: 1
+    price_increment: "0.000001"
+    size_increment: "0.1"
+    lot_size: "0.1"
+    maker_fee: "0.0002"
+    taker_fee: "0.0006"
+    bar_type: LABUSDT.BINANCE-1-HOUR-LAST-EXTERNAL

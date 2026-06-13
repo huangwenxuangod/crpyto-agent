@@ -1,0 +1,93 @@
+name: dynamic-carry-pool-agent
+display_name: "Dynamic Carry Pool Agent"
+version: "0.1.0"
+description: "Agent-managed dynamic pool for fee-aware Bitget spot and perpetual carry"
+long_description: |
+  This Playbook evaluates a market-neutral spot and perpetual carry strategy on
+  Bitget. It looks for persistent positive perpetual funding, then models an
+  equal-notional spot purchase and perpetual short. The economic thesis is that
+  leveraged long demand can pay funding to a hedged short while the spot leg
+  offsets most directional price exposure. The Playbook is designed as evidence
+  for an Agent workflow, not as a promise that every positive funding print is
+  profitable.
+
+  Entry requires several consecutive positive funding observations, a minimum
+  current funding level, and a controlled relationship between spot and
+  perpetual prices. Before opening, the simulator projects conservative funding
+  income and compares it with spot fees, perpetual fees, estimated slippage, a
+  safety reserve, and adverse basis risk. Candidates that cannot clear this
+  complete cost hurdle are rejected. Exit occurs when funding turns non-positive,
+  basis moves beyond the risk boundary, the holding limit is reached, or the
+  historical test window ends.
+
+  Subscribers may choose the trading symbol universe, margin budget, and
+  notional assigned to each paired position. The symbol universe controls which
+  Bitget markets the Agent inspects. Margin budget is the overall capital guard
+  used by the surrounding workflow. Notional per pair determines the simulated
+  size of both the spot long and perpetual short. Increasing pair notional raises
+  absolute profit and loss but does not improve the underlying edge.
+
+  The Playbook reports pair-level funding income, spot profit and loss,
+  perpetual profit and loss, fees, rejected opportunities, drawdown, and a
+  portfolio summary. A positive signal represents a complete paired trade even
+  though the managed signal names the perpetual short as its actionable leg.
+  The surrounding Agent applies four independent admission gates for market
+  quality, net alpha after all modeled costs, execution feasibility, and
+  portfolio risk. It dynamically admits, watches, evicts, or pauses symbols.
+  AgentHub should verify both legs, available balances, position reconciliation,
+  and execution state before any live action.
+
+  Evidence comes from paper evaluation of the complete paired workflow. It is
+  intended for implementation feedback, not for proving that the edge survives
+  every market regime.
+
+  Important risks include simultaneous-fill failure, temporary directional
+  exposure, funding reversal, widening basis, thin order books, delisting,
+  exchange constraints, and fees exceeding collected carry. Historical hourly
+  prices cannot reproduce queue position or every funding settlement detail.
+  Small-cap markets can show attractive rates while being impossible to execute
+  at the modeled cost. Past performance does not guarantee future profitability.
+market_type: contract
+trading_symbols: ["SKYAIUSDT", "TAGUSDT", "MAGMAUSDT", "CYSUSDT", "VELVETUSDT", "USUSDT", "SOONUSDT", "BLESSUSDT", "LABUSDT"]
+tags: ["funding", "carry", "basis", "market-neutral", "fee-aware", "agent"]
+decision_mode: deterministic
+backtest_support: none
+runtime_profile: deterministic
+execution_mode: signal_only
+follow_trade_supported: false
+official_evidence_kind: paper
+strategy_config:
+  trading_symbols: ["SKYAIUSDT", "TAGUSDT", "MAGMAUSDT", "CYSUSDT", "VELVETUSDT", "USUSDT", "SOONUSDT", "BLESSUSDT", "LABUSDT"]
+  margin_budget: "1000"
+  notional_per_pair: "100"
+  minimum_funding_rate: 0.0001
+  persistence_lookback: 3
+  expected_payments: 12
+  spot_fee_rate: 0.001
+  perpetual_fee_rate: 0.0002
+  round_trip_slippage_rate: 0.0004
+  safety_margin_rate: 0.001
+  maximum_holding_payments: 24
+  maximum_adverse_basis_rate: 0.003
+  pool_lookback: 18
+  minimum_positive_ratio: 0.85
+  minimum_average_funding_rate: 0.00008
+user_config_schema:
+  trading_symbols:
+    type: array
+    item_type: string
+    default: ["SKYAIUSDT", "TAGUSDT", "MAGMAUSDT", "CYSUSDT", "VELVETUSDT", "USUSDT", "SOONUSDT", "BLESSUSDT", "LABUSDT"]
+    options: ["SKYAIUSDT", "TAGUSDT", "MAGMAUSDT", "CYSUSDT", "VELVETUSDT", "USUSDT", "SOONUSDT", "BLESSUSDT", "LABUSDT"]
+    min_items: 1
+    max_items: 9
+    label: "Trading symbols"
+  margin_budget:
+    type: string
+    default: "1000"
+    pattern: "^[0-9]+(\\.[0-9]+)?$"
+    label: "Margin budget USDT"
+  notional_per_pair:
+    type: string
+    default: "100"
+    pattern: "^[0-9]+(\\.[0-9]+)?$"
+    label: "Notional per pair USDT"

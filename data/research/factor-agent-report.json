@@ -1,0 +1,658 @@
+{
+  "regime": "range",
+  "factor_count": 60,
+  "top_factors": [
+    {
+      "name": "momentum_72h",
+      "family": "momentum",
+      "window": 72,
+      "train_ic": 0.1452846281943824,
+      "test_ic": 0.13087264847828228,
+      "stability": 0.9008017579339659,
+      "turnover": 0.03747948378082218,
+      "score": 0.28774086631263907
+    },
+    {
+      "name": "spot_momentum_72h",
+      "family": "momentum",
+      "window": 72,
+      "train_ic": 0.14939294404598827,
+      "test_ic": 0.12113414754259823,
+      "stability": 0.8108424953812342,
+      "turnover": 0.032005301917399184,
+      "score": 0.2647275764110034
+    },
+    {
+      "name": "basis_z_48h",
+      "family": "basis",
+      "window": 48,
+      "train_ic": -0.28097501612142645,
+      "test_ic": -0.14434567779638202,
+      "stability": 0.5137313622717311,
+      "turnover": 0.14786920729543682,
+      "score": 0.24554868235646074
+    },
+    {
+      "name": "volatility_72h",
+      "family": "volatility",
+      "window": 72,
+      "train_ic": 0.1818066251043761,
+      "test_ic": -0.34615384615384615,
+      "stability": 0.0,
+      "turnover": 0.010077471157665052,
+      "score": 0.2440536327131829
+    },
+    {
+      "name": "funding_z_72h",
+      "family": "funding",
+      "window": 72,
+      "train_ic": -0.1226214696535686,
+      "test_ic": -0.09727010079122754,
+      "stability": 0.7932550561173015,
+      "turnover": 0.05301057110691319,
+      "score": 0.24153736562891054
+    },
+    {
+      "name": "basis_z_72h",
+      "family": "basis",
+      "window": 72,
+      "train_ic": -0.30826975442454413,
+      "test_ic": -0.13068797399783313,
+      "stability": 0.4239403059239207,
+      "turnover": 0.12593498960062588,
+      "score": 0.22485479646839285
+    },
+    {
+      "name": "spot_momentum_48h",
+      "family": "momentum",
+      "window": 48,
+      "train_ic": 0.05878368262661021,
+      "test_ic": 0.20001477395843595,
+      "stability": 0.29389670304467486,
+      "turnover": 0.03788953889271971,
+      "score": 0.19054494150931858
+    },
+    {
+      "name": "momentum_48h",
+      "family": "momentum",
+      "window": 48,
+      "train_ic": 0.05599338660788095,
+      "test_ic": 0.188343346794051,
+      "stability": 0.29729421060521133,
+      "turnover": 0.042783103854794585,
+      "score": 0.18366352751904905
+    },
+    {
+      "name": "basis_change_24h",
+      "family": "basis",
+      "window": 24,
+      "train_ic": -0.19207469186984383,
+      "test_ic": -0.08686266784858333,
+      "stability": 0.4522338003147461,
+      "turnover": 0.12875209918520514,
+      "score": 0.18097929914606797
+    },
+    {
+      "name": "volatility_48h",
+      "family": "volatility",
+      "window": 48,
+      "train_ic": 0.1997671860320298,
+      "test_ic": -0.23337929675957841,
+      "stability": 0.0,
+      "turnover": 0.01258313499566252,
+      "score": 0.179981015262153
+    },
+    {
+      "name": "return_reversal_48h",
+      "family": "reversal",
+      "window": 48,
+      "train_ic": -0.04845763458404844,
+      "test_ic": -0.09620719655930923,
+      "stability": 0.503679935774613,
+      "turnover": 0.03995818226305136,
+      "score": 0.16815183200731781
+    },
+    {
+      "name": "range_position_72h",
+      "family": "technical",
+      "window": 72,
+      "train_ic": 0.04269588922957031,
+      "test_ic": 0.07564482224990413,
+      "stability": 0.5644257988804307,
+      "turnover": 0.05567004407808116,
+      "score": 0.16681123097194267
+    },
+    {
+      "name": "funding_z_48h",
+      "family": "funding",
+      "window": 48,
+      "train_ic": -0.10776462501748293,
+      "test_ic": -0.05035047112511901,
+      "stability": 0.4672263381137412,
+      "turnover": 0.06064819743098431,
+      "score": 0.14520847530131625
+    },
+    {
+      "name": "return_reversal_6h",
+      "family": "reversal",
+      "window": 6,
+      "train_ic": -0.013147488938060115,
+      "test_ic": -0.020531698348599754,
+      "stability": 0.6403507744383339,
+      "turnover": 0.12751351308760261,
+      "score": 0.14301867168443866
+    },
+    {
+      "name": "basis_change_48h",
+      "family": "basis",
+      "window": 48,
+      "train_ic": -0.21508278673763187,
+      "test_ic": -0.06236662398634229,
+      "stability": 0.28996566825415016,
+      "turnover": 0.1105100429299108,
+      "score": 0.13842966539016177
+    },
+    {
+      "name": "volume_price_divergence_12h",
+      "family": "crowding",
+      "window": 12,
+      "train_ic": 0.03283417766176387,
+      "test_ic": 0.0916970353590072,
+      "stability": 0.3580724015036397,
+      "turnover": 0.19914826759282228,
+      "score": 0.13319953704848503
+    },
+    {
+      "name": "funding_z_3h",
+      "family": "funding",
+      "window": 3,
+      "train_ic": 0.03260469423932469,
+      "test_ic": 0.10356134475852784,
+      "stability": 0.3148345969758164,
+      "turnover": 0.24714549432517435,
+      "score": 0.1316246650981449
+    },
+    {
+      "name": "basis_z_24h",
+      "family": "basis",
+      "window": 24,
+      "train_ic": -0.24514787963063825,
+      "test_ic": -0.056670442233822504,
+      "stability": 0.2311683964764748,
+      "turnover": 0.17867774745720663,
+      "score": 0.1292655205617161
+    },
+    {
+      "name": "volume_z_6h",
+      "family": "volume",
+      "window": 6,
+      "train_ic": -0.024407396037499703,
+      "test_ic": -0.055767589218293445,
+      "stability": 0.437662742457107,
+      "turnover": 0.26041580727662733,
+      "score": 0.12587458122989742
+    },
+    {
+      "name": "volatility_12h",
+      "family": "volatility",
+      "window": 12,
+      "train_ic": 0.16800841623352036,
+      "test_ic": 0.04971437013690534,
+      "stability": 0.2959040460675834,
+      "turnover": 0.03797917225959747,
+      "score": 0.12261111454236395
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "basis_z_48h-return_reversal_48h",
+      "thesis": "range regime: combine basis_z_48h, return_reversal_48h for a short setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "return_reversal_48h"
+      ],
+      "weights": [
+        0.6000580046403713,
+        0.39994199535962877
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 440.7414477342042,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "basis_z_48h-return_reversal_48h-range_position_72h",
+      "thesis": "range regime: combine basis_z_48h, return_reversal_48h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "return_reversal_48h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.4565045202604038,
+        0.3042628001155615,
+        0.23923267962403472
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 412.0236337485126,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "basis_z_48h-funding_z_72h-range_position_72h",
+      "thesis": "range regime: combine basis_z_48h, funding_z_72h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "funding_z_72h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.4549751132518004,
+        0.3065936978447722,
+        0.2384311889034275
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 389.9025548642814,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "basis_z_48h-funding_z_72h",
+      "thesis": "range regime: combine basis_z_48h, funding_z_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "funding_z_72h"
+      ],
+      "weights": [
+        0.5974182590233545,
+        0.4025817409766454
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 369.62034786450727,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-funding_z_72h-return_reversal_48h",
+      "thesis": "range regime: combine momentum_72h, funding_z_72h, return_reversal_48h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "funding_z_72h",
+        "return_reversal_48h"
+      ],
+      "weights": [
+        0.4034921237426457,
+        0.2998924527108243,
+        0.29661542354653003
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 349.3533057861851,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "basis_z_48h-range_position_72h",
+      "thesis": "range regime: combine basis_z_48h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.6561450506545128,
+        0.3438549493454872
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 348.845060431045,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-basis_z_48h",
+      "thesis": "range regime: combine momentum_72h, basis_z_48h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "basis_z_48h"
+      ],
+      "weights": [
+        0.475523015671831,
+        0.524476984328169
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 333.9702377671017,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "funding_z_72h-return_reversal_48h-range_position_72h",
+      "thesis": "range regime: combine funding_z_72h, return_reversal_48h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "funding_z_72h",
+        "return_reversal_48h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.3614348048969074,
+        0.35748528103949884,
+        0.2810799140635937
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 328.0646744209348,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-basis_z_48h-range_position_72h",
+      "thesis": "range regime: combine momentum_72h, basis_z_48h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "basis_z_48h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.373001978203243,
+        0.4114016487721124,
+        0.21559637302464454
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 312.4039031419616,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-basis_z_48h-funding_z_72h",
+      "thesis": "range regime: combine momentum_72h, basis_z_48h, funding_z_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "basis_z_48h",
+        "funding_z_72h"
+      ],
+      "weights": [
+        0.3513468848124277,
+        0.3875172147854349,
+        0.26113590040213736
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 310.7288558310663,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "funding_z_72h-range_position_72h",
+      "thesis": "range regime: combine funding_z_72h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "funding_z_72h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.5625315564469221,
+        0.43746844355307796
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 261.1562974589582,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-basis_z_48h-return_reversal_48h",
+      "thesis": "range regime: combine momentum_72h, basis_z_48h, return_reversal_48h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "basis_z_48h",
+        "return_reversal_48h"
+      ],
+      "weights": [
+        0.35235233023224977,
+        0.38862616843082226,
+        0.2590215013369279
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 259.0872822493362,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "basis_z_48h-funding_z_72h-return_reversal_48h",
+      "thesis": "range regime: combine basis_z_48h, funding_z_72h, return_reversal_48h for a short setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "funding_z_72h",
+        "return_reversal_48h"
+      ],
+      "weights": [
+        0.4272820039359557,
+        0.2879321655045069,
+        0.28478583055953743
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 238.4903972302521,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-funding_z_72h-range_position_72h",
+      "thesis": "range regime: combine momentum_72h, funding_z_72h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "funding_z_72h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.43080316888447395,
+        0.32019117933207275,
+        0.24900565178345338
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 235.27810266436467,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-return_reversal_48h-range_position_72h",
+      "thesis": "range regime: combine momentum_72h, return_reversal_48h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "return_reversal_48h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.43231577278105776,
+        0.3178042853968748,
+        0.2498799418220674
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 234.78638392304526,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-funding_z_72h",
+      "thesis": "range regime: combine momentum_72h, funding_z_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "funding_z_72h"
+      ],
+      "weights": [
+        0.5736436897395308,
+        0.42635631026046905
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 208.90661532816637,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "momentum_72h-range_position_72h",
+      "thesis": "range regime: combine momentum_72h, range_position_72h for a short setup",
+      "regime": "range",
+      "factors": [
+        "momentum_72h",
+        "range_position_72h"
+      ],
+      "weights": [
+        0.6337122375982122,
+        0.3662877624017879
+      ],
+      "direction": "short",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 189.1557771470187,
+      "estimated_cost_bps": 14.0,
+      "accepted": true,
+      "rejection_reason": ""
+    },
+    {
+      "hypothesis_id": "basis_z_48h-volatility_72h-return_reversal_48h",
+      "thesis": "range regime: combine basis_z_48h, volatility_72h, return_reversal_48h for a long setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "volatility_72h",
+        "return_reversal_48h"
+      ],
+      "weights": [
+        0.24602697182507482,
+        0.5899946839763857,
+        0.1639783441985395
+      ],
+      "direction": "long",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 649.7622599228954,
+      "estimated_cost_bps": 14.0,
+      "accepted": false,
+      "rejection_reason": "failed IC stability or 2x cost hurdle"
+    },
+    {
+      "hypothesis_id": "basis_z_48h-volatility_72h",
+      "thesis": "range regime: combine basis_z_48h, volatility_72h for a long setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "volatility_72h"
+      ],
+      "weights": [
+        0.29428301302699944,
+        0.7057169869730006
+      ],
+      "direction": "long",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 557.9339329317722,
+      "estimated_cost_bps": 14.0,
+      "accepted": false,
+      "rejection_reason": "failed IC stability or 2x cost hurdle"
+    },
+    {
+      "hypothesis_id": "basis_z_48h-volatility_72h-funding_z_72h",
+      "thesis": "range regime: combine basis_z_48h, volatility_72h, funding_z_72h for a long setup",
+      "regime": "range",
+      "factors": [
+        "basis_z_48h",
+        "volatility_72h",
+        "funding_z_72h"
+      ],
+      "weights": [
+        0.2455820643332426,
+        0.5889277560168409,
+        0.16549017964991655
+      ],
+      "direction": "long",
+      "entry_quantile": 0.9,
+      "holding_hours": 4,
+      "expected_edge_bps": 498.0921381958861,
+      "estimated_cost_bps": 14.0,
+      "accepted": false,
+      "rejection_reason": "failed IC stability or 2x cost hurdle"
+    }
+  ],
+  "selected_hypothesis": {
+    "hypothesis_id": "basis_z_48h-return_reversal_48h",
+    "thesis": "range regime: combine basis_z_48h, return_reversal_48h for a short setup",
+    "regime": "range",
+    "factors": [
+      "basis_z_48h",
+      "return_reversal_48h"
+    ],
+    "weights": [
+      0.6000580046403713,
+      0.39994199535962877
+    ],
+    "direction": "short",
+    "entry_quantile": 0.9,
+    "holding_hours": 4,
+    "expected_edge_bps": 440.7414477342042,
+    "estimated_cost_bps": 14.0,
+    "accepted": true,
+    "rejection_reason": ""
+  },
+  "llm_review": {
+    "enabled": false,
+    "reason": "LLM_API_KEY, LLM_BASE_URL and LLM_MODEL are not configured"
+  },
+  "symbol": "LABUSDT",
+  "rows": 719
+}

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bitget-carry-agent"
+version = "0.1.0"
+description = "Market-neutral funding carry scanner and paper-trading agent for Bitget."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.28,<1",
+  "pydantic>=2.10,<3",
+  "pydantic-settings>=2.7,<3",
+  "rich>=13.9,<15",
+  "typer>=0.15,<1",
+]
+
+[project.optional-dependencies]
+backtest = [
+  "nautilus_trader==1.228.0",
+  "pandas>=2.3,<3",
+]
+demo = [
+  "plotly>=6,<7",
+  "streamlit>=1.45,<2",
+]
+dev = [
+  "pytest>=8.3,<9",
+  "respx>=0.22,<1",
+  "ruff>=0.9,<1",
+]
+
+[project.scripts]
+carry-agent = "carry_agent.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/carry_agent"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
